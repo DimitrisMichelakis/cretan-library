@@ -1,0 +1,58 @@
+body {
+    font-family: Arial, sans-serif;
+    color: #172c44;
+}
+
+.title {
+    color: #17538a;
+}
+
+/* Μπάρα πλοήγησης και πλαϊνό μενού */
+.blue-bar {
+    background-color: #17538a;
+}
+
+.navbar .navbar-brand {
+    font-size: clamp(1rem, 2vw, 1.625rem);
+    white-space: normal;
+}
+
+.navbar .nav-link {
+    font-size: clamp(0.8125rem, 1.4vw, 1rem);
+}
+
+.navbar .nav-link:hover {
+    text-decoration: underline;
+}
+
+.side-menu {
+    --bs-offcanvas-width: min(300px, 90vw);
+}
+
+/* Φωτογραφία του κτιρίου και καλωσόρισμα */
+.cover-photo {
+    display: block;
+    height: clamp(250px, 33vw, 640px);
+    object-fit: cover;
+    object-position: center 55%;
+}
+
+.welcome-text {
+    max-width: 800px;
+}
+
+/* Φωτογραφίες των χώρων */
+.gallery-photo {
+    aspect-ratio: 4 / 3;
+    object-fit: cover;
+}
+
+/* Χάρτης Leaflet */
+#map {
+    height: 245px;
+}
+
+/* Υποσέλιδο */
+.site-footer {
+    background-color: #2b2c2d;
+}
